@@ -1,0 +1,30 @@
+{
+  "welcome": "Welcome",
+  "login": "Login",
+  "email": "Email",
+  "password": "Password",
+  "auth": { "signout": "Sign Out", "signin": "Sign In" },
+  "homePage": {
+    "heading": {
+      "heading1": "Home",
+      "heading2": "Plan, prioritize, and accomplish your task with ease.",
+      "tokenHeading": "Token",
+      "tokenSubHeading": "Your tokens are depleting after using AI + features"
+    },
+    "emoji": {
+      "MoodSelection": "Mood Selection",
+      "Happy": "Happy",
+      "Lovely": "Lovely",
+      "Chill": "Chill",
+      "Sad": "Sad",
+      "Angry": "Angry",
+      "Surprised": "Surprised",
+      "Tired": "Tired"
+    }
+  },
+  "play&earn": { "heading": "Play & Earn" },
+  "invitaionCard": {
+    "heading": "Invite & Earn Rewards!",
+    "subHeading": "Invite your friends to join the app and earn 100 God Tokens for every successful referral!"
+  }
+}

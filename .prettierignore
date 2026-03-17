@@ -1,0 +1,21 @@
+# Ignore node_modules and build directories
+node_modules
+build
+
+# Ignore specific files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Ignore specific directories
+dist
+coverage
+
+# Ignore specific file types
+*.log
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
